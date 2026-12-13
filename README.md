@@ -53,7 +53,6 @@ Crop damage caused by animals (such as cows, buffaloes, goats, and wild animals)
 
 ## 📷 Diagrams & Hardware
 
-> *(Upload your extracted images to the `assets/` folder for them to display here)*
 
 - **Block Diagram:** `assets/block_diagram.png`
 - **Circuit Diagram (Proteus 8):** `assets/circuit_diagram.png`
